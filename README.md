@@ -48,7 +48,7 @@ JavaMail – Sends email notifications when wanted gear is found.
 Data Storage
 
 **JSON files** – Store the user's selected gear preferences and other necessary information.
-External Data Source
+External Data Source - Splatoon3.ink
 
 **Splatnet 3 API** – Provides shop inventory information.
 Java HTTP requests will be used to retrieve the available gear data.
@@ -63,4 +63,8 @@ Project Status
 <br>
 
 ## Current Status
-This project is currently in the planning stage. Features will be added and tested as development progresses.
+This project is currently in the developement stage (as of like 11/18 I forgot to update this). Features will be added and tested as development progresses.
+
+
+## Data Source and Credit
+Shop data comes from [Splatoon3.ink](https://splatoon3.ink) by Matt Isenhower, which publishes current SplatNet gear as a JSON file.
