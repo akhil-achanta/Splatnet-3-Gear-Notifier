@@ -1,7 +1,0 @@
-target/
-.env
-*.iml
-.idea/
-.vscode/
-.vs/
-.DS_Store
