@@ -6,6 +6,13 @@ The goal of this project is to create a Java application that automatically chec
 <br>
 <br>
 
+## How to use
+https://docs.google.com/document/d/1N6r4-84MJfeJQZlIAtifyfkA36nIEvtfUdXfZCNkS2o/edit?usp=sharing
+
+### Demo
+https://youtu.be/7ut7ggeOWHA
+<br>
+<br>
 
 ## MVP Scope
 
@@ -18,17 +25,15 @@ A system that compares available shop gear with the user's saved preferences.
 An email notification system that alerts users when wanted gear appears.
 Automatic shop checking every 4 hours, 2 minutes after the shop updates.
 <br>
+<br>
 
 ## Future Ideas
-
-Add filters to sort gear by brand, ability, or gear type.
-<br>
-Allow users to create accounts and save their gear preferences.
-<br>
-Add the ability to set a time for notifications to happen at.
-<br>
-Add a notification history so users can see previously found gear.
-<br>
+- [x] MVP
+- [x] Add a notification history so users can see previously found gear.
+- [ ] Add filters to sort gear by brand, or stars. OR a list of gear and abilities
+- [ ] Add the ability to set a time for notifications to happen at.
+- [ ] Allow users to create accounts and save their gear preferences.
+- [ ] Make a webpage or easier way to run the code without the terminal.
 <br>
 
 
@@ -50,7 +55,7 @@ Add a notification history so users can see previously found gear.
 
 
 ## Current Status
-I've currently made the MVP; future features will be added slowly.
+I've currently made the MVP; future features will be added very slowly.
 
 
 ## Data Source and Credit
